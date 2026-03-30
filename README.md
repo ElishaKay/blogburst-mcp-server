@@ -15,6 +15,10 @@ Chat naturally to generate content, manage auto-pilot daily posting, track analy
 - **Title Brainstorming** — AI-powered multi-turn title ideation
 - **Auto-Publishing** — Publish directly to connected platforms (Bluesky, Telegram, Discord)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/shensi8312-blogburst-mcp-server).
+
 ## Quick Start
 
 ### 1. Get your API key
